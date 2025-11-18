@@ -10,7 +10,7 @@ Transitioning to cloud-native DevOps practices.
 **Production:** PowerShell, Active Directory, Azure AD, Intune, Windows Server
 **Learning:** Docker, Kubernetes, Terraform, AWS, Python, CI/CD
 
-### 🎯 2025 Goals
+### 🎯 2025-2026 Goals
 - [ ] Master containerization (Docker)
 - [ ] Deploy production K8s cluster
 - [ ] Automate infrastructure with Terraform
